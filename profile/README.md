@@ -1,12 +1,17 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://colegiofarroupilha.poa.br/wp-content/uploads/2025/04/logo_horizontal.svg" alt="Colégio Farroupilha" width="300">
+</p>
 
-<!--
+<h1 align="center">Colégio Farroupilha</h1>
 
-**Here are some ideas to get you started:**
+<p align="center">
+  Organização responsável pela centralização dos repositórios e projetos
+  desenvolvidos pelo setor de tecnologia e desenvolvimento do
+  Colégio Farroupilha.
+</p>
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+<p align="center">
+  <a href="https://www.colegiofarroupilha.poa.br">
+    Site Institucional
+  </a>
+</p>
